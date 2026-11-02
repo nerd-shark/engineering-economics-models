@@ -46,6 +46,14 @@ Companion to **"The Economics of Migration: Sunk Cost vs. Rip-and-Replace"** (Pa
 
 > Download: [`migration-crossover-calculator.xlsx`](./migration-crossover/migration-crossover-calculator.xlsx)
 
+### [`dev-tool-roi/`](./dev-tool-roi/) — Dev-Tool ROI & payback calculator
+
+Turns a developer-productivity tool purchase into a business case: gross recovered capacity, two honest haircuts (adoption ramp and a productivity-gain discount), net benefit, ROI, payback period, and the break-even hours each developer has to save for the tool to pay for itself. Sweeps hours-saved-per-week to show where ROI crosses zero.
+
+Companion to **"The Real ROI of Developer Productivity Tooling: It's Arithmetic"** (Part 9).
+
+> Download: [`dev-tool-roi-calculator.xlsx`](./dev-tool-roi/dev-tool-roi-calculator.xlsx)
+
 ---
 
 ## How to use any of them

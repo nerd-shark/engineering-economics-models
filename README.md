@@ -54,6 +54,22 @@ Companion to **"The Real ROI of Developer Productivity Tooling: It's Arithmetic"
 
 > Download: [`dev-tool-roi-calculator.xlsx`](./dev-tool-roi/dev-tool-roi-calculator.xlsx)
 
+### [`concurrency-safety-roi/`](./concurrency-safety-roi/) — Concurrency Safety ROI calculator
+
+Answers two economic questions from concurrent systems design: (1) what do data race incidents cost per year, and when does Rust's compile-time prevention beat a runtime race detector or no protection? (2) When does `RwLock` outperform `Mutex` in throughput and CPU dollars, at a given read fraction and concurrent reader count?
+
+Crossover companion to **"The Concurrent Engine: Shared State Without Data Races in Rust"** (Rust for Systems Architects, Part 7).
+
+> Download: [`concurrency-safety-roi-calculator.xlsx`](./concurrency-safety-roi/concurrency-safety-roi-calculator.xlsx)
+
+### [`ai-vs-human-cost/`](./ai-vs-human-cost/) — AI-vs-Human cost model
+
+Compares four ways to run an engineering org over three years: no AI, AI as an amplifier, cutting headcount and not backfilling, and cutting then rehiring. Prices the AI seats, governance, review and rework overhead, severance, recruiting, ramp, and the output given up while seats are empty. Sweeps review overhead, the value of an engineer-year of output, and the rehire premium.
+
+Companion to **"The Economics of AI Labor Substitution"** (Part 10).
+
+> Download: [`ai-vs-human-cost-calculator.xlsx`](./ai-vs-human-cost/ai-vs-human-cost-calculator.xlsx)
+
 ---
 
 ## How to use any of them

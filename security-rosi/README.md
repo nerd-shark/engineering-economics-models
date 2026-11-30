@@ -41,3 +41,7 @@ At $1.5M breach cost / 20% breach probability:
 - [IBM Cost of a Data Breach Report 2024](https://www.ibm.com/reports/data-breach) — component-level breach cost data
 - [Verizon DBIR 2024](https://www.verizon.com/business/resources/reports/dbir/) — breach probability by industry
 - [Gordon & Loeb (2002), Management Science](https://doi.org/10.1287/mnsc.48.4.438.264) — the economic model
+
+---
+
+Series: Engineering Economics, Part 11.2. All models: [engineering-economics-models](../README.md).

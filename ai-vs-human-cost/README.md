@@ -84,3 +84,7 @@ Part of the Engineering Economics series: why good technical decisions are also 
 ## License
 
 Released under the [MIT License](../LICENSE). Free to use, copy, and adapt for your own workforce decisions. Attribution appreciated but not required. No warranty: the numbers are only as good as the assumptions you put in the blue cells.
+
+---
+
+Series: Engineering Economics, Part 10. All models: [engineering-economics-models](../README.md).

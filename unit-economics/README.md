@@ -74,3 +74,7 @@ Part of the Engineering Economics series: why good technical decisions are also 
 ## License
 
 Released under the [MIT License](../LICENSE). Free to use, copy, and adapt for your own unit-economics work. Attribution appreciated but not required. No warranty: the numbers are only as good as the assumptions you put in the blue cells.
+
+---
+
+Series: Engineering Economics, Part 3. All models: [engineering-economics-models](../README.md).

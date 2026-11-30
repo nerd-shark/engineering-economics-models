@@ -46,6 +46,16 @@ Companion to **"The Economics of Migration: Sunk Cost vs. Rip-and-Replace"** (Pa
 
 > Download: [`migration-crossover-calculator.xlsx`](./migration-crossover/migration-crossover-calculator.xlsx)
 
+### [`technical-debt-balance-sheet/`](./technical-debt-balance-sheet/) — Technical debt balance sheet
+Turns "the codebase is slowing us down" into the three numbers finance can act on: the principal to clear a piece of debt, the interest you pay each year you carry it, and the payback period on a paydown. Includes a sensitivity tab on the assumptions you are least sure of.
+Companion to **"Technical Debt Is a Balance Sheet Liability, Not a Metaphor"** (Part 7).
+> Download: [`technical-debt-balance-sheet-calculator.xlsx`](./technical-debt-balance-sheet/technical-debt-balance-sheet-calculator.xlsx)
+
+### [`portfolio-review/`](./portfolio-review/) — Production portfolio review scorecard
+Scores every application in your portfolio on a value-to-cost ratio, makes a keep / watch / sunset call against a threshold you control, and totals the annual spend you would recover by retiring the worst performers.
+Companion to **"The Production Portfolio Review"** (Part 8).
+> Download: [`portfolio-review-calculator.xlsx`](./portfolio-review/portfolio-review-calculator.xlsx)
+
 ### [`dev-tool-roi/`](./dev-tool-roi/) — Dev-Tool ROI & payback calculator
 
 Turns a developer-productivity tool purchase into a business case: gross recovered capacity, two honest haircuts (adoption ramp and a productivity-gain discount), net benefit, ROI, payback period, and the break-even hours each developer has to save for the tool to pay for itself. Sweeps hours-saved-per-week to show where ROI crosses zero.
@@ -53,14 +63,6 @@ Turns a developer-productivity tool purchase into a business case: gross recover
 Companion to **"The Real ROI of Developer Productivity Tooling: It's Arithmetic"** (Part 9).
 
 > Download: [`dev-tool-roi-calculator.xlsx`](./dev-tool-roi/dev-tool-roi-calculator.xlsx)
-
-### [`concurrency-safety-roi/`](./concurrency-safety-roi/) — Concurrency Safety ROI calculator
-
-Answers two economic questions from concurrent systems design: (1) what do data race incidents cost per year, and when does Rust's compile-time prevention beat a runtime race detector or no protection? (2) When does `RwLock` outperform `Mutex` in throughput and CPU dollars, at a given read fraction and concurrent reader count?
-
-Crossover companion to **"The Concurrent Engine: Shared State Without Data Races in Rust"** (Rust for Systems Architects, Part 7).
-
-> Download: [`concurrency-safety-roi-calculator.xlsx`](./concurrency-safety-roi/concurrency-safety-roi-calculator.xlsx)
 
 ### [`ai-vs-human-cost/`](./ai-vs-human-cost/) — AI-vs-Human cost model
 
@@ -70,6 +72,23 @@ Companion to **"The Economics of AI Labor Substitution"** (Part 10).
 
 > Download: [`ai-vs-human-cost-calculator.xlsx`](./ai-vs-human-cost/ai-vs-human-cost-calculator.xlsx)
 
+### [`reliability-economics/`](./reliability-economics/) — Reliability economics calculator
+Finds the economic optimum SLA by comparing the marginal cost of each additional "nine" of availability against the marginal value of the downtime it avoids. Catches both over-engineering (spending $2M a year to prevent $200K in losses) and under-engineering.
+Companion to **"The Economics of Reliability: How Much Is a Nine Worth?"** (Part 11.1).
+> Download: [`reliability-economics-calculator.xlsx`](./reliability-economics/reliability-economics-calculator.xlsx)
+
+### [`security-rosi/`](./security-rosi/) — Security ROSI calculator
+Estimates expected annual loss from under-investing in security, then finds the economic optimum security spend using Gordon-Loeb marginal analysis and return on security investment (ROSI).
+Companion to **"The Economics of Security: How Much Is a Breach Worth Preventing?"** (Part 11.2).
+> Download: [`security-rosi-calculator.xlsx`](./security-rosi/security-rosi-calculator.xlsx)
+
+### [`concurrency-safety-roi/`](./concurrency-safety-roi/) — Concurrency Safety ROI calculator
+
+Answers two economic questions from concurrent systems design: (1) what do data race incidents cost per year, and when does Rust's compile-time prevention beat a runtime race detector or no protection? (2) When does `RwLock` outperform `Mutex` in throughput and CPU dollars, at a given read fraction and concurrent reader count?
+
+Crossover companion to **"The Concurrent Engine: Shared State Without Data Races in Rust"** (Rust for Systems Architects, Part 7).
+
+> Download: [`concurrency-safety-roi-calculator.xlsx`](./concurrency-safety-roi/concurrency-safety-roi-calculator.xlsx)
 ---
 
 ## How to use any of them

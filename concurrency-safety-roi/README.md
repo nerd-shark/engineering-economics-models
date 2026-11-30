@@ -107,3 +107,7 @@ The numbers change with your inputs. The structure of the comparison does not.
 **Article**: Part 7 of Rust for Systems Architects  
 **Build script**: `build_concurrency_safety_roi.py`  
 **License**: MIT — free to use, adapt, and share
+
+---
+
+Series: Rust for Systems Architects, Part 7. All models: [engineering-economics-models](../README.md).

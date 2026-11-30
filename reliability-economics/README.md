@@ -34,3 +34,7 @@ Defaults reproduce the article's worked example:
 - E-commerce platform, $5,000/minute revenue at risk
 - Current target: 99.9%
 - Economic optimum: **99.99%** (the $400K step, not the $2M step)
+
+---
+
+Series: Engineering Economics, Part 11.1. All models: [engineering-economics-models](../README.md).
